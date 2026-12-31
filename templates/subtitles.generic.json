@@ -1,0 +1,25 @@
+{
+  "title": "<Brand> · <Product> (Bilingual ZH/EN Skeleton)",
+  "default_anchors": {
+    "s1": 0.0,
+    "s2": 18.0,
+    "s3": 36.0,
+    "s4": 55.4
+  },
+  "cues": [
+    { "anchor": "s1", "start": 0.80, "end": 4.20, "zh": "【Act I 严肃指控台词】", "en": "[Act I serious accusation line]" },
+    { "anchor": "s1", "start": 5.20, "end": 8.80, "zh": "【Act I 无辜主角一本正经回应】", "en": "[Act I deadpan innocent reply]" },
+
+    { "anchor": "s2", "start": 0.60, "end": 4.50, "zh": "【Act II 发现荒诞道具 1】", "en": "[Act II absurd prop 1 reveal]" },
+    { "anchor": "s2", "start": 9.00, "end": 13.00, "zh": "【Act II 发现荒诞道具 2（升级）】", "en": "[Act II absurd prop 2 escalation]" },
+
+    { "anchor": "s3", "start": 0.80, "end": 4.20, "zh": "【Act III 副手宣布误会解除/放人】", "en": "[Act III sidekick clears the suspect]" },
+    { "anchor": "s3", "start": 12.00, "end": 14.00, "zh": "【Act III 主角疑惑：不是放我走吗？】", "en": "[Act III confused line before twist]" },
+    { "anchor": "s3", "start": 14.20, "end": 17.80, "zh": "【Act III 反差反转：把好友加上，链接发我！】", "en": "[Act III petty reversal: send me the link!]" },
+
+    { "anchor": "s4", "start": 0.40, "end": 2.00, "zh": "【Act IV 副手推门报事】", "en": "[Act IV sidekick enters]" },
+    { "anchor": "s4", "start": 3.00, "end": 3.70, "zh": "啊？", "en": "Huh?!" },
+    { "anchor": "s4", "start": 9.00, "end": 12.50, "zh": "【Act IV 焕新后装深沉金句前半句】", "en": "[Act IV glow-up deadpan motto part 1]" },
+    { "anchor": "s4", "start": 14.20, "end": 15.80, "zh": "【Act IV 落点金句，如：要相信奇迹。】", "en": "[Act IV punchline motto]" }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "prefix": "my_comedy_ad",
+  "brand_name": "<Your Brand>",
+  "product_name": "<Your Product>",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "output_dir": "outputs",
+  "assets_slots": {
+    "CHAR_A_BEFORE": "assets/cast/char_a_before.png",
+    "CHAR_A_AFTER": "assets/cast/char_a_after.png",
+    "CHAR_B_FOIL": "assets/cast/char_b_foil.png",
+    "CHAR_C_CATALYST": "assets/cast/char_c_catalyst.png",
+    "LOC_PRESSURE": "assets/locations/loc_pressure_empty.jpg",
+    "LOC_PAYOFF": "assets/locations/loc_payoff_empty.jpg",
+    "PROP_HERO_PRODUCT": "assets/props/prop_hero_product.png",
+    "PROP_ABSURD_1": "assets/props/prop_absurd_1.png",
+    "PROP_ABSURD_2": "assets/props/prop_absurd_2.png",
+    "PROP_EASTER_EGG": "assets/props/prop_easter_egg.png"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "file": "assets/scenes/act1_pressure.mp4"
+    },
+    {
+      "id": "s2",
+      "file": "assets/scenes/act2_evidence.mp4"
+    },
+    {
+      "id": "s3",
+      "file": "assets/scenes/act3_reversal.mp4",
+      "insert_intertitle_after": true
+    },
+    {
+      "id": "s4",
+      "file": "assets/scenes/act4_glowup.mp4",
+      "end_tag": {
+        "enabled": true,
+        "title": "<Brand> · <Product>",
+        "subtitle": "<Understated deadpan one-line slogan>",
+        "fade_in_start": 13.80,
+        "fade_in_dur": 0.60,
+        "fade_out_start": 17.60,
+        "fade_out_dur": 0.45
+      }
+    }
+  ],
+  "intertitle": {
+    "text": "三 天 后",
+    "subtext": "THREE DAYS LATER",
+    "duration": 1.4
+  },
+  "bgm_cues": [],
+  "packaging": {
+    "watermark": "@YourHandle",
+    "watermark_opacity": 0.50,
+    "watermark_scale": 0.70,
+    "attribution": "Created with <Your Tool>",
+    "outro_duration": 2.0,
+    "xfade": 0.4,
+    "classic_ad_outro": false
+  },
+  "subtitles": {
+    "cues_file": "subtitles.generic.json",
+    "burn_in_packaged": true,
+    "mux_softsub_clean": true
+  }
+}

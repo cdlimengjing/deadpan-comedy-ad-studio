@@ -26,22 +26,21 @@
   <rect width="1200" height="440" rx="14" fill="url(#bg)" stroke="#2a2f3d" stroke-width="1"/>
 
   <!-- Header -->
-  <text x="600" y="44" text-anchor="middle" fill="#e5c078" font-size="13" letter-spacing="4" font-weight="600">DEADPAN COMEDY AD STUDIO · FIVE-STAGE PIPELINE</text>
-  <text x="600" y="72" text-anchor="middle" fill="#f5f1e8" font-size="22" font-weight="700">冷幽默反转 AI 喜剧广告短片 · 全链路工程架构</text>
-  <rect x="260" y="88" width="680" height="1.5" fill="url(#goldLine)"/>
+  <text x="600" y="44" text-anchor="middle" fill="#e5c078" font-size="13" letter-spacing="4" font-weight="600">UNIVERSAL · TOOL-AGNOSTIC · FIVE-STAGE PIPELINE</text>
+  <text x="600" y="72" text-anchor="middle" fill="#f5f1e8" font-size="22" font-weight="700">通用冷幽默反转 AI 喜剧广告短片 · 全链路资产与工具架构</text>
+  <rect x="240" y="88" width="720" height="1.5" fill="url(#goldLine)"/>
 
-  <!-- 5 Stage Cards -->
   <!-- Stage 1 -->
   <g transform="translate(32, 118)">
     <rect width="206" height="186" rx="10" fill="url(#cardBg)" stroke="#32394a" stroke-width="1.2"/>
     <rect x="14" y="14" width="62" height="22" rx="4" fill="#2c3345"/>
     <text x="45" y="29" text-anchor="middle" fill="#e5c078" font-size="11" font-weight="700">STAGE 01</text>
-    <text x="14" y="60" fill="#f5f1e8" font-size="16" font-weight="700">四幕喜剧剧本</text>
-    <text x="14" y="84" fill="#9ea6b8" font-size="12">• 严肃开局憋住反差</text>
-    <text x="14" y="106" fill="#9ea6b8" font-size="12">• 荒诞物证层层加码</text>
+    <text x="14" y="60" fill="#f5f1e8" font-size="16" font-weight="700">四幕反转蓝图</text>
+    <text x="14" y="84" fill="#9ea6b8" font-size="12">• 任意品类 6 套通用模板</text>
+    <text x="14" y="106" fill="#9ea6b8" font-size="12">• 前两幕严肃憋足反差</text>
     <text x="14" y="128" fill="#9ea6b8" font-size="12">• 规避平台敏感引导词</text>
     <text x="14" y="150" fill="#9ea6b8" font-size="12">• 严防商品过早剧透</text>
-    <text x="14" y="172" fill="#c9a35a" font-size="11">4 幕 × 18s · 零浪费</text>
+    <text x="14" y="172" fill="#c9a35a" font-size="11">4 幕 · 60–90s · 全品类</text>
   </g>
 
   <line x1="238" y1="211" x2="262" y2="211" stroke="#d8b26a" stroke-width="1.8" marker-end="url(#arrow)"/>
@@ -51,12 +50,12 @@
     <rect width="206" height="186" rx="10" fill="url(#cardBg)" stroke="#32394a" stroke-width="1.2"/>
     <rect x="14" y="14" width="62" height="22" rx="4" fill="#2c3345"/>
     <text x="45" y="29" text-anchor="middle" fill="#e5c078" font-size="11" font-weight="700">STAGE 02</text>
-    <text x="14" y="60" fill="#f5f1e8" font-size="16" font-weight="700">Visual DNA 锁脸</text>
-    <text x="14" y="84" fill="#9ea6b8" font-size="12">• 角色/场景/道具三库</text>
-    <text x="14" y="106" fill="#9ea6b8" font-size="12">• 秃顶→长发多状态派生</text>
-    <text x="14" y="128" fill="#9ea6b8" font-size="12">• 中文品牌标签原字锁定</text>
-    <text x="14" y="150" fill="#9ea6b8" font-size="12">• @ExactName 强绑定</text>
-    <text x="14" y="172" fill="#c9a35a" font-size="11">~104 cr 锁全剧资产</text>
+    <text x="14" y="60" fill="#f5f1e8" font-size="16" font-weight="700">10 资产槽位锁定</text>
+    <text x="14" y="84" fill="#9ea6b8" font-size="12">• 4 角色 (A_BEFORE→AFTER)</text>
+    <text x="14" y="106" fill="#9ea6b8" font-size="12">• 2 空镜 (高压场 / 圣光场)</text>
+    <text x="14" y="128" fill="#9ea6b8" font-size="12">• 4 道具 (主品 + 荒诞递进)</text>
+    <text x="14" y="150" fill="#9ea6b8" font-size="12">• 母图原字/骨相一致性校验</text>
+    <text x="14" y="172" fill="#c9a35a" font-size="11">GPT Image / Nano Banana / Flux</text>
   </g>
 
   <line x1="470" y1="211" x2="494" y2="211" stroke="#d8b26a" stroke-width="1.8" marker-end="url(#arrow)"/>
@@ -66,12 +65,12 @@
     <rect width="206" height="186" rx="10" fill="url(#cardBg)" stroke="#32394a" stroke-width="1.2"/>
     <rect x="14" y="14" width="62" height="22" rx="4" fill="#2c3345"/>
     <text x="45" y="29" text-anchor="middle" fill="#e5c078" font-size="11" font-weight="700">STAGE 03</text>
-    <text x="14" y="60" fill="#f5f1e8" font-size="16" font-weight="700">原生对白生成</text>
-    <text x="14" y="84" fill="#9ea6b8" font-size="12">• happy-wan-elements</text>
-    <text x="14" y="106" fill="#9ea6b8" font-size="12">• 16:9 / 720p / 16 cr/s</text>
-    <text x="14" y="128" fill="#9ea6b8" font-size="12">• Locked Intro 镜头契约</text>
-    <text x="14" y="150" fill="#9ea6b8" font-size="12">• 禁用 AI 配乐留干声</text>
-    <text x="14" y="172" fill="#c9a35a" font-size="11">288 cr/幕 × 4 = 1,152 cr</text>
+    <text x="14" y="60" fill="#f5f1e8" font-size="16" font-weight="700">干声多镜视频生成</text>
+    <text x="14" y="84" fill="#9ea6b8" font-size="12">• 多参考身份强绑定</text>
+    <text x="14" y="106" fill="#9ea6b8" font-size="12">• Locked Intro 空间契约</text>
+    <text x="14" y="128" fill="#9ea6b8" font-size="12">• 原生对白 / TTS+口型兜底</text>
+    <text x="14" y="150" fill="#9ea6b8" font-size="12">• 禁用 AI BGM 留净干声</text>
+    <text x="14" y="172" fill="#c9a35a" font-size="11">Kolbo / Veo / Seedance / Kling</text>
   </g>
 
   <line x1="702" y1="211" x2="726" y2="211" stroke="#d8b26a" stroke-width="1.8" marker-end="url(#arrow)"/>
@@ -82,11 +81,11 @@
     <rect x="14" y="14" width="62" height="22" rx="4" fill="#3a2f1a"/>
     <text x="45" y="29" text-anchor="middle" fill="#f0cd84" font-size="11" font-weight="700">STAGE 04</text>
     <text x="14" y="60" fill="#f8f2e4" font-size="16" font-weight="700">外科级补拍 &amp; L-cut</text>
-    <text x="14" y="84" fill="#c7bc9f" font-size="12">• 穿模/关门逻辑 4s 单补</text>
+    <text x="14" y="84" fill="#c7bc9f" font-size="12">• 穿模/调度仅补 3–4s 单镜</text>
     <text x="14" y="106" fill="#c7bc9f" font-size="12">• 静音窗 0.03s 无痕拼接</text>
     <text x="14" y="128" fill="#c7bc9f" font-size="12">• L-cut 剪剧透保台词</text>
     <text x="14" y="150" fill="#c7bc9f" font-size="12">• 光流慢动作 + 7% 慢推</text>
-    <text x="14" y="172" fill="#f0cd84" font-size="11">省 78% 积分 · 零定格</text>
+    <text x="14" y="172" fill="#f0cd84" font-size="11">省 ~78% 重抽成本 · 零定格</text>
   </g>
 
   <line x1="934" y1="211" x2="958" y2="211" stroke="#d8b26a" stroke-width="1.8" marker-end="url(#arrow)"/>
@@ -96,12 +95,12 @@
     <rect width="208" height="186" rx="10" fill="url(#cardGold)" stroke="#6a542d" stroke-width="1.3"/>
     <rect x="14" y="14" width="62" height="22" rx="4" fill="#3a2f1a"/>
     <text x="45" y="29" text-anchor="middle" fill="#f0cd84" font-size="11" font-weight="700">STAGE 05</text>
-    <text x="14" y="60" fill="#f8f2e4" font-size="16" font-weight="700">0 积分本地成片包装</text>
-    <text x="14" y="84" fill="#c7bc9f" font-size="12">• 原音逐字中英双语字幕</text>
+    <text x="14" y="60" fill="#f8f2e4" font-size="16" font-weight="700">0 成本后制包装交付</text>
+    <text x="14" y="84" fill="#c7bc9f" font-size="12">• 原音逐字锚点双语字幕</text>
     <text x="14" y="106" fill="#c7bc9f" font-size="12">• 硬烧 ASS + 双软字幕轨</text>
-    <text x="14" y="128" fill="#c7bc9f" font-size="12">• 精准卡点 BGM 自动闪避</text>
+    <text x="14" y="128" fill="#c7bc9f" font-size="12">• 侧链闪避混音 / 留干声</text>
     <text x="14" y="150" fill="#c7bc9f" font-size="12">• 右下轻落版 + 2s 黑屏</text>
-    <text x="14" y="172" fill="#f0cd84" font-size="11">0 cr · 三版母带同步交付</text>
+    <text x="14" y="172" fill="#f0cd84" font-size="11">FFmpeg + Pillow / NLE 可接力</text>
   </g>
 
   <!-- Bottom 4 Hard QA Gates Strip -->
@@ -130,7 +129,7 @@
     <g transform="translate(884, 42)">
       <circle cx="8" cy="11" r="7" fill="#2c3345" stroke="#c9a35a" stroke-width="1.2"/>
       <text x="8" y="15" text-anchor="middle" fill="#e5c078" font-size="10" font-weight="700">4</text>
-      <text x="22" y="15" fill="#d8dde8" font-size="12.5">响度与署名闸门（峰值 ≤ -0.5dB · kolbo.ai 落版）</text>
+      <text x="22" y="15" fill="#d8dde8" font-size="12.5">响度与署名闸门（峰值 ≤ -0.5dB · 工具合规落版）</text>
     </g>
   </g>
 </svg>

@@ -1,0 +1,88 @@
+{
+  "prefix": "my_comedy_ad",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "output_dir": "outputs",
+  "scenes": [
+    {
+      "id": "s1",
+      "file": "assets/scenes/scene01_raw.mp4"
+    },
+    {
+      "id": "s2",
+      "file": "assets/scenes/scene02_raw.mp4",
+      "lcut": {
+        "cut_start": 14.167,
+        "cut_end": 16.380,
+        "slow_factor": 1.82,
+        "zoom_pct": 0.07,
+        "zoom_dur": 3.0,
+        "audio_keep_ranges": [
+          [0.0, 14.167],
+          [14.340, 16.250],
+          [16.950, 18.040]
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "file": "assets/scenes/scene03_raw.mp4",
+      "splices": [
+        { "start": 0.0, "end": 4.250, "anchor_name": "s3_p1" },
+        { "file": "assets/scenes/scene03_shot2_fix.mp4", "anchor_name": "s3_p2" },
+        { "file": "assets/scenes/scene03_shot3_fix.mp4", "anchor_name": "s3_p3" },
+        { "start": 11.667, "anchor_name": "s3_p4" }
+      ],
+      "insert_intertitle_after": true
+    },
+    {
+      "id": "s4",
+      "file": "assets/scenes/scene04_raw.mp4",
+      "end_tag": {
+        "enabled": true,
+        "title": "梦境牌 · 奇迹生发液",
+        "subtitle": "发量自由，从此不再只是梦境",
+        "fade_in_start": 13.80,
+        "fade_in_dur": 0.60,
+        "fade_out_start": 17.60,
+        "fade_out_dur": 0.45
+      }
+    }
+  ],
+  "intertitle": {
+    "text": "三 天 后",
+    "subtext": "THREE DAYS LATER",
+    "duration": 1.4
+  },
+  "bgm_cues": [
+    {
+      "id": "glow_up_reveal",
+      "file": "assets/music/reveal_sting.mp3",
+      "anchor": "s4",
+      "offset": 3.625,
+      "volume": 0.62,
+      "fade_in": 0.08,
+      "fade_out": 1.20,
+      "highpass": 70,
+      "loop": false,
+      "duck": true,
+      "duck_ratio": 6.0,
+      "duck_threshold": 0.018
+    }
+  ],
+  "packaging": {
+    "watermark": "@Kolbo&YourIP",
+    "watermark_opacity": 0.50,
+    "watermark_scale": 0.70,
+    "attribution": "Created with kolbo.ai",
+    "outro_duration": 2.0,
+    "xfade": 0.4,
+    "classic_ad_outro": false
+  },
+  "subtitles": {
+    "cues_file": "subtitles.example.json",
+    "burn_in_packaged": true,
+    "mux_softsub_clean": true
+  }
+}

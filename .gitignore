@@ -1,0 +1,26 @@
+# Media & rendered outputs (never commit raw video or third-party audio)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.flac
+outputs/
+assets/scenes/
+assets/music/
+
+# Python / OS / Editor junk
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+desktop.ini
+_tmp_*
+*.tmp
+.env
+*.key
+*.pem

@@ -1,0 +1,34 @@
+{
+  "title": "梦境牌 · 奇迹生发液 (Bilingual ZH/EN Example)",
+  "default_anchors": {
+    "s1": 0.0,
+    "s2": 18.048,
+    "s3": 35.131,
+    "s3_p2": 39.351,
+    "s3_p4": 47.397,
+    "s4": 55.239
+  },
+  "cues": [
+    { "anchor": "s1", "start": 0.85, "end": 1.65, "zh": "王大强！", "en": "Wang Daqiang!" },
+    { "anchor": "s1", "start": 1.95, "end": 4.70, "zh": "昨晚抢金店的光头就是你，还戴假发演我！", "en": "You're the bald jewelry-store thief—wearing a wig to fool me!" },
+    { "anchor": "s1", "start": 6.00, "end": 8.55, "zh": "张队，真不是假发，不信您拽！", "en": "Captain, it's really not a wig—pull it if you don't believe me!" },
+    { "anchor": "s1", "start": 8.85, "end": 9.95, "zh": "嗷，疼！", "en": "Ow, that hurts!" },
+    { "anchor": "s1", "start": 10.05, "end": 12.65, "zh": "张队，真肉长的，发量比我厚三倍！", "en": "Captain, it's real—three times thicker than mine!" },
+    { "anchor": "s1", "start": 14.40, "end": 17.95, "zh": "胡说！十天前你还是大光头，当我秃二十年不懂科学？", "en": "Nonsense! You were bald 10 days ago—I've been bald 20 years, I know science!" },
+
+    { "anchor": "s2", "start": 0.46, "end": 4.58, "zh": "行，那包里这团不明黑毛是啥？非法捕猎？", "en": "Fine. Then what's this black furball in your bag? Poaching?" },
+    { "anchor": "s2", "start": 5.96, "end": 7.82, "zh": "天哪，手机长毛了！", "en": "Oh my god—the phone grew hair!" },
+    { "anchor": "s2", "start": 8.11, "end": 11.43, "zh": "生发液漏包里了，接电话都得先撩刘海！", "en": "Hair serum leaked in my bag—gotta part its bangs just to answer!" },
+    { "anchor": "s2", "start": 13.41, "end": 15.90, "zh": "连保温杯……都长……长发了！", "en": "Even the thermos... grew long hair!" },
+
+    { "anchor": "s3", "start": 0.80, "end": 4.15, "zh": "张队，指纹复核搞错了，真凶刚抓到，他是无辜的！", "en": "Captain! Fingerprint mix-up—we got the real thief, he's innocent!" },
+    { "anchor": "s3_p2", "start": 0.65, "end": 3.85, "zh": "对不住兄弟，委屈您了，东西拿好，您慢走。", "en": "So sorry, buddy—our bad. Grab your stuff, take care!" },
+    { "anchor": "s3_p4", "start": 0.22, "end": 2.05, "zh": "张队，我不是无辜的吗？", "en": "Captain... aren't I innocent?!" },
+    { "anchor": "s3_p4", "start": 2.45, "end": 6.30, "zh": "案子结了！把好友加上，链接发我，才能出门！", "en": "Case closed! Add me and send the link—then you can leave!" },
+
+    { "anchor": "s4", "start": 0.35, "end": 1.65, "zh": "张队，新案子！", "en": "Captain, new case!" },
+    { "anchor": "s4", "start": 3.00, "end": 3.60, "zh": "啊？", "en": "Huh?!" },
+    { "anchor": "s4", "start": 8.55, "end": 11.80, "zh": "小王啊，以后查案，别总信监控……", "en": "Xiao Wang... next time, don't just trust the CCTV..." },
+    { "anchor": "s4", "start": 14.40, "end": 15.65, "zh": "要相信奇迹。", "en": "Believe in miracles." }
+  ]
+}
